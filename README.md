@@ -1,4 +1,4 @@
-## Hi there 👋
+## Soy alumno de la UPA, estudio la carrera de mecatrónica, voy en primer cuatrimestre y me gusta escuchar musica y jugar futbol o videojuegos
 
 <!--
 **up250251etjc/up250251etjc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
